@@ -26,7 +26,7 @@ A terminal-based audio spectrum visualizer written in Java, inspired by [CAVA](h
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/cava-java-clone.git
+git clone https://github.com/OldGameBox/cava-java-clone.git
 cd cava-java-clone
 
 # Build the project
